@@ -1,0 +1,1 @@
+-- data.sql content moved to CommandLineRunner in StudentAppApplication to prevent crash

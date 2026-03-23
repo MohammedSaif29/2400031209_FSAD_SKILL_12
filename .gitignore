@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+backend/maven/
+backend/mvn.zip
+
+# build outputs
+frontend/build/
+backend/target/
+*.class
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.log
